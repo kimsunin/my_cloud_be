@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 가상환경
+venv/
+env/
+ENV/
+
+# 환경 변수 파일
+.env
+.env.*
+!env.example
+
+# 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+
+# 클라우드 스토리지 (빈 디렉토리만 생성하고 데이터는 볼륨 마운트)
+cloud_storage/*
+!cloud_storage/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 로그
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 테스트
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Git
+.git/
+.gitignore
+
+
+
+
